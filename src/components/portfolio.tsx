@@ -6,11 +6,11 @@ const GITHUB = "https://github.com/priyankakommani";
 const LINKEDIN = "https://www.linkedin.com/in/priyanka-kommani-668315244";
 
 const skillGroups: { title: string; items: string[] }[] = [
-    { title: "Backend", items: ["Node.js", "TypeScript", "Express", "NestJS", "Hono.js", "REST APIs", "GraphQL", "WebSockets"] },
-    { title: "Frontend", items: ["React.js", "Next.js 14", "Tailwind CSS", "TanStack Query"] },
-    { title: "Data", items: ["PostgreSQL", "Drizzle ORM", "Prisma", "Redis", "MongoDB", "BullMQ"] },
-    { title: "AI / LLM", items: ["Gemini", "Anthropic", "OpenAI APIs", "RAG", "pgvector", "LiveKit Agents"] },
-    { title: "Cloud & Tools", items: ["AWS S3", "Docker", "GitHub Actions", "Git", "JWT", "Zod"] },
+    { title: "Backend", items: ["Node.js", "TypeScript", "Python", "FastAPI", "Express", "NestJS", "Hono.js", "REST APIs", "GraphQL", "WebSockets"] },
+    { title: "Frontend", items: ["React.js", "Next.js", "Tailwind CSS", "TanStack Query"] },
+    { title: "Data", items: ["PostgreSQL", "SQL", "Drizzle ORM", "SQLAlchemy", "Prisma", "Redis", "MongoDB", "BullMQ"] },
+    { title: "AI / LLM", items: ["Gemini", "Anthropic", "OpenAI APIs", "RAG", "pgvector", "BM25 search", "LiveKit Agents"] },
+    { title: "Cloud & Tools", items: ["AWS S3", "Docker", "Railway", "GitHub Actions", "Linux", "Git", "JWT", "Zod"] },
     { title: "Integrations", items: ["Zerodha Kite", "Upstox", "Zoho Payments", "UPI Autopay", "Stripe", "Razorpay", "Deepgram"] },
 ];
 
@@ -31,6 +31,9 @@ const experience = [
             "Integrated stock-order execution with 7 broker APIs behind one broker layer; Zerodha Kite Connect basket orders and Upstox run live in production.",
             "Built subscription billing on Zoho Payments with opt-in UPI Autopay and webhook-driven access grants.",
             "Built KYC onboarding with CVL KRA PAN verification and automatic fallback to Digio Aadhaar eSign during upstream outages, released behind feature flags.",
+            "Built Auto Calls, a research engine that ingests NSE's daily F&O files and live price feeds into PostgreSQL, backtests rules on 2 years of prices and publishes only calls that pass tested rules.",
+            "Built the RAG index behind the in-app AI assistant: Gemini embeddings, re-embedding only changed chunks, and per-user access tags so answers only use what that subscriber may see.",
+            "Built a Python voice agent (LiveKit Agents) for AI sales calls with BM25 search over a sales playbook, plus a proctored hiring assessment portal and an events app with QR check-in.",
         ],
     },
     {
@@ -338,8 +341,8 @@ export default function Portfolio() {
                 </Reveal>
                 <Reveal delay={240}>
                     <p className="dm-sans text-base md:text-lg text-[#b5b0a8] max-w-xl leading-relaxed mb-10">
-                        I build production software end to end: fintech apps with live broker trading and UPI Autopay, real-time voice AI, RAG pipelines and
-                        full-stack platforms with Node.js, TypeScript and PostgreSQL.
+                        I build production software end to end: fintech apps with live broker trading and UPI Autopay, market-data pipelines, real-time voice
+                        AI, RAG search and full-stack platforms with Node.js, TypeScript, Python and PostgreSQL.
                     </p>
                 </Reveal>
                 <Reveal delay={320}>
@@ -379,7 +382,8 @@ export default function Portfolio() {
                         <Reveal>
                             <p className="dm-sans text-[#b5b0a8] leading-relaxed mb-5">
                                 At <span className="text-[#ece8e0]">Growsin</span>, a fintech startup, I build a live investment-research app on Google Play: in-app
-                                stock ordering through broker APIs, Zoho Payments with UPI Autopay, and KYC onboarding.
+                                stock ordering through broker APIs, Zoho Payments with UPI Autopay, KYC onboarding, market-data pipelines and the RAG index behind
+                                its AI assistant.
                             </p>
                             <p className="dm-sans text-[#b5b0a8] leading-relaxed mb-5">
                                 Before that I was the sole backend owner at <span className="text-[#ece8e0]">Orotron</span>, shipping REST APIs and real-time AI
