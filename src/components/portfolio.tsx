@@ -15,7 +15,7 @@ const skillGroups: { title: string; items: string[] }[] = [
 ];
 
 const stats = [
-    { value: "1.5+ yrs", label: "Shipping production software" },
+    { value: "1.9 yrs", label: "Shipping production software" },
     { value: "7", label: "Broker APIs integrated" },
     { value: "9", label: "Google Play releases" },
     { value: "<500ms", label: "Real-time AI voice latency" },
@@ -398,7 +398,7 @@ export default function Portfolio() {
                             <div className="grid grid-cols-3 gap-4 pt-5 border-t border-[#ffffff12]">
                                 {[
                                     ["Education", "B.Tech CSE", "IIIT Srikakulam · 9.0"],
-                                    ["Experience", "1.5+ years", "Production"],
+                                    ["Experience", "1.9 years", "Production"],
                                     ["Location", "Visakhapatnam", "Andhra Pradesh, India"],
                                 ].map(([title, val, sub]) => (
                                     <div key={title}>
